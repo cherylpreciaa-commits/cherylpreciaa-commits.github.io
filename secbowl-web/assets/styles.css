@@ -1,35 +1,21 @@
-.quicksand-light {
-  font-family: "Quicksand", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 200;
-  font-style: normal;
-}
-
-.quicksand-regular {
-  font-family: "Quicksand", sans-serif;
+.inter-regular {
+  font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
 }
 
-.quicksand-bold {
-  font-family: "Quicksand", sans-serif;
+.inter-semibold {
+  font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
 }
 
-.libre-baskerville-regular {
-  font-family: "Libre Baskerville", serif;
+.inter-extrabold {
+  font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.libre-baskerville-bold {
-  font-family: "Libre Baskerville", serif;
-  font-optical-sizing: auto;
-  font-weight: 700;
+  font-weight: 800;
   font-style: normal;
 }
 
@@ -38,8 +24,8 @@
   margin-right: 0;
   margin-bottom: 0;
   margin-left: 0;
-  padding-top: 0 ;
-  padding bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
   padding-left: 0;
   box-sizing: border-box;
   /* default font */
@@ -56,7 +42,7 @@ body {
 header {
   position: sticky;
   top: 0;
-  z-index: 10;
+  z-index: 99999;
   display: flex;
   width: 100%;
   height: 90px;
@@ -132,50 +118,127 @@ section {
   top: 0;
   width: 90%;
   height: 500px;
-  background-color:#E95328;
+  background-color:black;
   margin-left: 5%;
-   }
-
-.headline {
-  color: #292929;
+  margin-bottom: 5%;
+  border-radius: 22px;
 }
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  text-align: center;
+}
+
 .fold {
-  display: flex;
+/*  display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   min-height: 70vh;
   margin-bottom: 30px;
+  top: 0px;*/
+
+  position: absolute;
   top: 0px;
+  left: 100%;
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 22px;
 }
-.title, .text {
-  width: 60%;
-  min-width: 280px;
-  text-align: center;
+
+.SLIDEone {
+  animation-name: theSLIDEone;
+  animation-duration: 9s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
 }
+
+@keyframes theSLIDEone {
+ 0%, 30% {
+    left: 0%;    
+  }
+  33.33% {
+    left: -100%;
+  }
+  34%, 96.67% {
+    left: 100%;
+  }
+  100% {
+    left: 0%;
+  }
+}
+
+.SLIDEtwo {
+  animation-name: theSLIDEtwo;
+  animation-duration: 9s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@keyframes theSLIDEtwo {
+  0%, 30% {
+    left: 100%;
+  }
+  33.33%, 63.33% {
+    left: 0%;
+  }
+  66.67% {
+    left: -100%; 
+  }
+  67.33%, 100% {
+    left: 100%;
+  }
+}
+
+.SLIDEthree {
+  animation-name: theSLIDEthree;
+  animation-duration: 9s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@keyframes theSLIDEthree {
+  0%, 63.33% {
+    left: 100%;
+  }
+  66.67%, 96.67% {
+    left: 0%;
+  }
+  100% {
+    left: -100%;
+  }
+}
+
 .title {
-  margin-bottom: 10px;
-  padding-top:8px;
-  padding-bottom: 8px;
-  padding-right: 0;
-  padding-left: 0;
-  font-size: clamp(40px, 4vw, 56px);
+  display: block;
+  position: absolute;
+  text-align: center;
+  top: 38%;
+  left:0%;
+  width: 100%;
+  min-width: 100px;
+  color: #FFFFFF;
+  font-size: 72px
 }
-.text {
-  /*font-size: 20px;*/
-  line-height:1.3;
-  color: #292929
-}
-.button {
-    display: flex;
-    align-items: center;
-    /* width: 160px; */
+
+.container .button {
+    display: block;
+    position: absolute;
+    text-align: center;
+    top: 300px;
+    left: calc(50% - 91px);
+    width: 182px; 
     height: 40px;
-    margin-top: 50px;
+    z-index: 999;
     padding: 5px 30px;
-    background-color: whitesmoke;
+    background-color: #292929;
+    color: white;
     font-size: 20px;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 footer {
   position: relative;
@@ -231,13 +294,13 @@ footer section {
   width: 50px;
 }
 .TitleC {
-  font-family: "Quicksand", sans-serif;
+  font-family: "inter-extrabold", sans-serif;
   margin-bottom: 20px;
   font-weight: 700;
 
 }
 .TextC {
-  font-family: "Quicksand", sans-serif;
+  font-family: "inter-regular", sans-serif;
   width: 100%;
   display: inline-block;
   margin-bottom: 10px;
@@ -258,6 +321,422 @@ footer section {
   }
 }
 
+
 #cherod2 h1 {
   font-size: 72px;
+}
+
+
+section.content.pgSection {
+  display: block;
+  width: 84%;
+  height: auto;
+  margin: 0 auto 64px;
+  background: transparent;
+  border-radius: 0;
+}
+section.content.pgSection, section.content.pgSection * {
+  font-family: "Inter", sans-serif;
+}
+section.content.pgSectionFull {
+  width: 100%;
+  margin: 0 0 64px;
+}
+.pgContainer {
+  width: 84%;
+  margin: 0 auto;
+}
+.pgPlaceholder {
+  background: #D9D9D9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  font-weight: 800;
+  font-size: 20px;
+}
+.pgPillButton {
+  display: inline-block;
+  background: #000;
+  color: #F9C724;
+  padding: 10px 30px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* About page */
+.pgAboutHero .title {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.pgAboutQuoteHeading {
+  text-align: right;
+  font-size: clamp(22px, 3vw, 38px);
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 10px;
+}
+.pgAboutQuoteHeading strong {
+  font-weight: 800;
+  border-bottom: 3px solid #000;
+  padding-bottom: 2px;
+}
+.pgAboutQuoteBox {
+  border: 2px solid #000;
+  padding: 34px 40px;
+  text-align: left;
+  color: #000;
+}
+.pgAboutQuoteBox h3 {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.35;
+  margin-bottom: 16px;
+}
+.pgAboutQuoteBox p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.pgAboutSlideRow, .pgFoodHeroContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+.pgAboutSlideImage {
+  width: 46%;
+  height: 300px;
+  border-radius: 22px;
+  background: #6e6e6e;
+  color: #fff;
+  font-size: 54px;
+  font-weight: 400;
+}
+.pgAboutSlideText {
+  width: 48%;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #000;
+}
+.pgAboutSecRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 20px 10px;
+}
+.pgAboutSecItem {
+  font-size: 28px;
+  color: #000;
+}
+.pgAboutSecItem b {
+  font-size: 56px;
+  font-weight: 800;
+  margin-right: 4px;
+}
+.pgAboutStarHeading {
+  text-align: center;
+  margin-bottom: 56px;
+}
+.pgAboutStarHeading h2 {
+  display: inline-block;
+  font-size: clamp(36px, 5.2vw, 66px);
+  font-weight: 800;
+  color: #000;
+  border-bottom: 5px solid #000;
+  padding-bottom: 4px;
+}
+.pgAboutStarGrid {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 36px;
+}
+.pgAboutStarColumn {
+  width: 24%;
+  display: flex;
+  flex-direction: column;
+}
+.pgAboutStarColumn .pgPlaceholder {
+  flex: 1;
+  min-height: 140px;
+  border: 1px solid #c5c5c5;
+}
+.pgAboutStarText {
+  width: 38%;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #000;
+  padding-top: 8px;
+}
+.pgAboutFounder {
+  background: #000 !important;
+  margin-bottom: 0 !important;
+}
+.pgAboutFounderContainer {
+  display: flex;
+  gap: 64px;
+  align-items: stretch;
+}
+.pgAboutFounderLeft {
+  width: 28%;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+}
+.pgAboutFounderTag {
+  background: #F9C724;
+  color: #000;
+  text-align: center;
+  padding: 36px 16px;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.pgAboutFounderRight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 56px 0 64px;
+  text-align: left;
+}
+.pgAboutFounderRight h2 {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+.pgAboutFounderRight p {
+  color: #9e9e9e;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Food page */
+.pgFoodHero {
+  background: #000 !important;
+  padding: 30px 0;
+}
+.pgFoodHero h1 {
+  width: 46%;
+  color: #F9C724;
+  font-size: clamp(42px, 5.5vw, 72px);
+  font-weight: 800;
+  line-height: 1.08;
+  text-align: left;
+}
+.pgFoodHeroImage {
+  width: 48%;
+  height: 360px;
+  border-radius: 26px;
+}
+.pgFoodPorsiRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+}
+.pgFoodPorsiCard {
+  width: 47%;
+  text-align: center;
+  cursor: pointer;
+}
+.pgFoodPorsiImage {
+  width: 100%;
+  height: 330px;
+  border-radius: 28px;
+  background-size: cover;
+  background-position: center;
+}
+.pgFoodPorsiCard .pgPillButton {
+  margin-top: 22px;
+}
+.pgFoodAlaCarte {
+  display: flex !important;
+  background: #fff !important;
+}
+.pgFoodAlaCarteImage {
+  width: 50%;
+  min-height: 340px;
+}
+.pgFoodAlaCarteBody {
+  width: 50%;
+  padding: 36px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+}
+.pgFoodAlaCarteBody h2 {
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #000;
+}
+.pgFoodAlaCarteLink {
+  text-align: right;
+  font-size: 24px;
+  color: #000;
+}
+.pgFoodAlaCarteLink a {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.pgFoodChipsBanner {
+  background: #EA530E !important;
+  padding: 44px 20px 36px;
+  text-align: center;
+}
+.pgFoodChipsSubtitle {
+  color: #F9C724;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1;
+}
+.pgFoodChipsTitle {
+  color: #F9C724;
+  font-size: clamp(56px, 8vw, 96px);
+  font-weight: 900;
+  line-height: 0.95;
+}
+.pgFoodChipsCaption {
+  color: #F9C724;
+  font-size: 16px;
+  font-weight: 700;
+}
+.pgFoodDrinksTitle {
+  text-align: center;
+  font-size: 32px;
+  color: #000;
+  margin-bottom: 36px;
+}
+.pgFoodDrinksRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+.pgFoodDrinksViewport {
+  width: 596px;
+  height: 240px;
+  overflow: hidden;
+  position: relative;
+}
+.pgFoodDrinksTrack {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 240px;
+  position: relative;
+  left: -178px;
+}
+/* ini buat animasi nya */
+.pgFoodDrinksTrack.pgFoodDrinksAnimate {
+  transition: left 0.4s ease;
+}
+.pgFoodDrinksTrack.pgFoodDrinksAnimate .pgPlaceholder {
+  transition: width 0.4s ease, height 0.4s ease, font-size 0.4s ease;
+}
+.pgFoodDrinksButton {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.pgFoodDrinksImage {
+  width: 150px;
+  height: 150px;
+  background: #7F7F7F;
+  flex-shrink: 0;
+}
+.pgFoodDrinksImageMain {
+  width: 240px;
+  height: 240px;
+  background: #7F7F7F;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+/* Porsi Lite & Reguler */
+.pgPorsiHeader {
+  background: #fff;
+  padding: 24px 32px;
+  text-align: left;
+}
+.pgPorsiHeader h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 800;
+  color: #000;
+}
+.pgPorsiHeroImage {
+  width: 100%;
+  height: 460px;
+}
+.pgPorsiGrid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px 60px;
+}
+.pgPorsiCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px 18px 28px;
+  text-align: left;
+}
+.pgPorsiCardImageBox {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #ECECEC;
+  display: flex;
+  flex-direction: column;
+}
+.pgPorsiCardBadge {
+  background: #F9C724;
+  color: #000;
+  font-weight: 800;
+  font-size: 20px;
+  text-align: center;
+  padding: 8px 6px;
+}
+.pgPorsiCardPicture {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 14px;
+}
+.pgPorsiCardTitle {
+  margin-top: 16px;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #000;
+}
+
+/* buat mobile/lebar layar di bawah 768px */
+@media (max-width: 768px) {
+  .pgAboutSlideRow, .pgFoodHeroContainer, .pgAboutStarGrid,
+  .pgAboutFounderContainer, .pgFoodPorsiRow, .pgFoodAlaCarte {
+    flex-direction: column;
+  }
+  .pgAboutSlideImage, .pgAboutSlideText, .pgAboutStarColumn, .pgAboutStarText, .pgAboutFounderLeft,
+  .pgFoodHero h1, .pgFoodHeroImage, .pgFoodPorsiCard, .pgFoodAlaCarteImage, .pgFoodAlaCarteBody {
+    width: 100%;
+  }
+  .pgAboutSecRow { flex-direction: column; gap: 16px; align-items: center; }
+  .pgPorsiGrid { grid-template-columns: 1fr; gap: 28px; }
+  .pgFoodDrinksRow { gap: 12px; }
+  .pgFoodDrinksViewport { width: 314px; height: 130px; }
+  .pgFoodDrinksTrack { gap: 12px; height: 130px; left: -92px; }
+  .pgFoodDrinksImage { width: 80px; height: 80px; font-size: 14px; }
+  .pgFoodDrinksImageMain { width: 130px; height: 130px; font-size: 16px; }
 }
