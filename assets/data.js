@@ -271,7 +271,7 @@ var pageFood = `
     <section class="content pgSection pgSectionFull pgFoodChipsBanner">
       <div class="pgFoodChipsSubtitle">SALTED EGG</div>
       <div class="pgFoodChipsTitle">CHIPS</div>
-      <div class="pgFoodChipsImage"><img src="assets/images/chips.jpg"></div>
+      <div class="pgFoodChipsImage"><img src="assets/images/Chips.jpg"></div>
       <div class="pgFoodChipsCaption">Straight from the wok!</div>
     </section>
 
